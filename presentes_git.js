@@ -374,6 +374,7 @@ const presentes = [
   { id: 112, nome: 'Terno do Allan ', valor: 700, imagem: './106.png', categoria: 'outros', linkpgm: '#', pago: true, pagoPor: 'Michelle Santos'}, 
   { id: 113, nome: 'PIX ', valor: 75, imagem: './106.png', categoria: 'outros', linkpgm: '#', pago: true, pagoPor: 'Gabriela Klein'},
   { id: 114, nome: 'PIX ', valor: 288, imagem: './106.png', categoria: 'outros', linkpgm: '#', pago: true, pagoPor: 'Tais Roberta Tachotte'},
+  { id: 115, nome: 'PIX ', valor: 400, imagem: './106.png', categoria: 'outros', linkpgm: '#', pago: true, pagoPor: 'Franco'},
 ];
 
 // FILTROS - LISTA DE PRESENTES
