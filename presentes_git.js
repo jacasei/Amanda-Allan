@@ -270,7 +270,7 @@ const presentes = [
   { id: 8,  nome: 'Liquidificador', valor: 170, imagem: './8.png', categoria: 'cozinha', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 9,  nome: 'Jogo de Jantar', valor: 320, imagem: './9.png', categoria: 'casa', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 10, nome: 'Cafeteira Espresso', valor: 399, imagem: './10.png', categoria: 'cozinha', linkpgm: '#', pago: false, pagoPor: ''},
-  { id: 11, nome: 'Faqueiro', valor: 93, imagem: './11.png', categoria: 'cozinha', linkpgm: '#', pago: false, pagoPor: ''},
+  { id: 11, nome: 'Faqueiro', valor: 200, imagem: './11.png', categoria: 'cozinha', linkpgm: '#', pago: true, pagoPor: 'Lucas e o Allan'},
   { id: 12, nome: 'Sanduicheira', valor: 260, imagem: './12.png', categoria: 'cozinha', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 13, nome: 'Jogo de Facas', valor: 120, imagem: './13.png', categoria: 'cozinha', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 14, nome: 'Pipoqueira Elétrica', valor: 160, imagem: './14.png', categoria: 'cozinha', linkpgm: '#', pago: true, pagoPor: 'Ângela Mota Pereira'},
@@ -319,7 +319,7 @@ const presentes = [
   { id: 57, nome: 'Luminária de Mesa Articulável', valor: 92, imagem: './57.png', categoria: 'casa', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 58, nome: 'Mesa de Jantar Oval', valor: 577, imagem: './58.png', categoria: 'moveis', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 59, nome: 'Panela de Arroz Elétrica', valor: 130, imagem: './59.png', categoria: 'cozinha', linkpgm: '#', pago: false, pagoPor: ''},
-  { id: 60, nome: 'Kit Travessas LE CHEF', valor: 75, imagem: './60.png', categoria: 'cozinha', linkpgm: '#', pago: false, pagoPor: ''},
+  { id: 60, nome: 'Kit Travessas LE CHEF', valor: 75, imagem: './60.png', categoria: 'cozinha', linkpgm: '#', pago: true, pagoPor: 'Gabi'},
   { id: 61, nome: 'Kit Tigelas', valor: 115, imagem: './61.png', categoria: 'cozinha', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 62, nome: 'Kit Banheiro', valor: 140, imagem: './62.png', categoria: 'casa', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 63, nome: 'Kit Travessas Ferro Fundido', valor: 173, imagem: './63.png', categoria: 'cozinha', linkpgm: '#', pago: false, pagoPor: ''},
@@ -375,6 +375,7 @@ const presentes = [
   { id: 113, nome: 'PIX ', valor: 75, imagem: './106.png', categoria: 'outros', linkpgm: '#', pago: true, pagoPor: 'Gabriela Klein'},
   { id: 114, nome: 'PIX ', valor: 288, imagem: './106.png', categoria: 'outros', linkpgm: '#', pago: true, pagoPor: 'Tais Roberta Tachotte'},
   { id: 115, nome: 'PIX ', valor: 400, imagem: './106.png', categoria: 'outros', linkpgm: '#', pago: true, pagoPor: 'Franco'},
+  { id: 116, nome: 'App casamento ', valor: 155, imagem: './108.png', categoria: 'outros', linkpgm: '#', pago: true, pagoPor: 'Mateus Noronha'},
 ];
 
 // FILTROS - LISTA DE PRESENTES
