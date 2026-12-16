@@ -358,7 +358,7 @@ const presentes = [
   { id: 96, nome: 'Kit Limpeza', valor: 114, imagem: './96.png', categoria: 'limpeza', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 97, nome: 'Mesa Bistrô + Banquetas', valor: 754, imagem: './97.png', categoria: 'cozinha', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 98, nome: 'Vale ingresso de show', valor: 300, imagem: './98.png', categoria: 'outros', linkpgm: '#', pago: false, pagoPor: ''},
-  { id: 99, nome: 'Vale restaurante romântico', valor: 250, imagem: './99.png', categoria: 'outros', linkpgm: '#', pago: false, pagoPor: ''},
+  { id: 99, nome: 'Vale restaurante romântico', valor: 250, imagem: './99.png', categoria: 'outros', linkpgm: '#', pago: true, pagoPor: 'Nathalia Silvestre'},
   { id: 100, nome: 'Vale dia de Spar casal', valor: 350, imagem: './100.png', categoria: 'outros', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 101, nome: 'Vale passagem aérea 1', valor: 3705, imagem: './101.png', categoria: 'outros', linkpgm: '#', pago: true, pagoPor: 'Jefferson'},
   { id: 102, nome: 'Vale passagem aérea 2', valor: 2600, imagem: './101.png', categoria: 'outros', linkpgm: '#', pago: true, pagoPor: 'Geiza e Eduardo'},
