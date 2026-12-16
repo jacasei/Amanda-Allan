@@ -260,7 +260,7 @@ function trocarMetodoPagamento(metodo) {
 
 // lISTA DE PRESENTES
 const presentes = [
-  { id: 1,  nome: 'Jogo de Panelas', valor: 260, imagem: './1.png', categoria: 'cozinha', linkpgm: '#',pago: false, pagoPor: ''},
+  { id: 1,  nome: 'Jogo de Panelas', valor: 260, imagem: './1.png', categoria: 'cozinha', linkpgm: '#',pago: true, pagoPor: 'Talia Vilar Costa'},
   { id: 2,  nome: 'Lava e Seca', valor: 3060, imagem: './2.png', categoria: 'eletrodomesticos', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 3,  nome: 'Aspirador', valor: 170, imagem: './3.png', categoria: 'eletrodomesticos', linkpgm: '#',pago: false, pagoPor: ''},
   { id: 4,  nome: 'Cesto Roupa Bambu', valor: 94, imagem: './4.png', categoria: 'casa', linkpgm: '#', pago: false, pagoPor: ''},
