@@ -314,7 +314,7 @@ const presentes = [
   { id: 52, nome: 'Kit Porta-retratos', valor: 120, imagem: './52.png', categoria: 'casa', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 53, nome: 'Aparador Bar com Adega', valor: 294, imagem: './53.png', categoria: 'moveis', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 54, nome: 'Kit Petisqueiras', valor: 132, imagem: './54.png', categoria: 'cozinha', linkpgm: '#', pago: false, pagoPor: ''},
-  { id: 55, nome: 'Colcha Casal', valor: 105, imagem: './55.png', categoria: 'quarto', linkpgm: '#', pago: false, pagoPor: ''},
+  { id: 55, nome: 'Colcha Casal', valor: 105, imagem: './55.png', categoria: 'quarto', linkpgm: '#', pago: true, pagoPor: 'Luiza'},
   { id: 56, nome: 'Arara Dupla Closet', valor: 120, imagem: './56.png', categoria: 'casa', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 57, nome: 'Luminária de Mesa Articulável', valor: 92, imagem: './57.png', categoria: 'casa', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 58, nome: 'Mesa de Jantar Oval', valor: 577, imagem: './58.png', categoria: 'moveis', linkpgm: '#', pago: false, pagoPor: ''},
