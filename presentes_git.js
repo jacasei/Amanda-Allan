@@ -262,7 +262,7 @@ function trocarMetodoPagamento(metodo) {
 const presentes = [
   { id: 1,  nome: 'Jogo de Panelas', valor: 260, imagem: './1.png', categoria: 'cozinha', linkpgm: '#',pago: true, pagoPor: 'Talia Vilar Costa'},
   { id: 2,  nome: 'Lava e Seca', valor: 3060, imagem: './2.png', categoria: 'eletrodomesticos', linkpgm: '#', pago: false, pagoPor: ''},
-  { id: 3,  nome: 'Aspirador', valor: 170, imagem: './3.png', categoria: 'eletrodomesticos', linkpgm: '#',pago: false, pagoPor: ''},
+  { id: 3,  nome: 'Aspirador', valor: 150, imagem: './3.png', categoria: 'eletrodomesticos', linkpgm: '#',pago: true  , pagoPor: 'Adriana'},
   { id: 4,  nome: 'Cesto Roupa Bambu', valor: 94, imagem: './4.png', categoria: 'casa', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 5,  nome: 'Geladeira', valor: 3400, imagem: './5.png', categoria: 'eletrodomesticos', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 6,  nome: 'Micro-ondas', valor: 570, imagem: './6.png', categoria: 'eletrodomesticos', linkpgm: '#', pago: false, pagoPor: ''},
@@ -357,7 +357,7 @@ const presentes = [
   { id: 95, nome: 'Kit Potes com Trava', valor: 160, imagem: './95.png', categoria: 'cozinha', linkpgm: '#', pago: true, pagoPor: 'Jean Mota'},
   { id: 96, nome: 'Kit Limpeza', valor: 114, imagem: './96.png', categoria: 'limpeza', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 97, nome: 'Mesa Bistrô + Banquetas', valor: 754, imagem: './97.png', categoria: 'cozinha', linkpgm: '#', pago: false, pagoPor: ''},
-  { id: 98, nome: 'Vale ingresso de show', valor: 300, imagem: './98.png', categoria: 'outros', linkpgm: '#', pago: false, pagoPor: ''},
+  { id: 98, nome: 'Vale ingresso de show', valor: 300, imagem: './98.png', categoria: 'outros', linkpgm: '#', pago: true, pagoPor: 'Brana'},
   { id: 99, nome: 'Vale restaurante romântico', valor: 250, imagem: './99.png', categoria: 'outros', linkpgm: '#', pago: true, pagoPor: 'Nathalia Silvestre'},
   { id: 100, nome: 'Vale dia de Spar casal', valor: 350, imagem: './100.png', categoria: 'outros', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 101, nome: 'Vale passagem aérea 1', valor: 3705, imagem: './101.png', categoria: 'outros', linkpgm: '#', pago: true, pagoPor: 'Jefferson'},
