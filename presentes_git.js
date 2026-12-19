@@ -323,7 +323,7 @@ const presentes = [
   { id: 61, nome: 'Kit Tigelas', valor: 115, imagem: './61.png', categoria: 'cozinha', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 62, nome: 'Kit Banheiro', valor: 150, imagem: './62.png', categoria: 'casa', linkpgm: '#', pago: true, pagoPor: 'Carmen Lucia'},
   { id: 63, nome: 'Kit Travessas Ferro Fundido', valor: 173, imagem: './63.png', categoria: 'cozinha', linkpgm: '#', pago: false, pagoPor: ''},
-  { id: 64, nome: 'Bandeja de Café com Alças', valor: 126, imagem: './64.png', categoria: 'cozinha', linkpgm: '#', pago: false, pagoPor: ''},
+  { id: 64, nome: 'Bandeja de Café com Alças', valor: 126, imagem: './64.png', categoria: 'cozinha', linkpgm: '#', pago: true, pagoPor: 'Isabela Neres'},
   { id: 65, nome: 'Kit Taças Vinho', valor: 126, imagem: './65.png', categoria: 'cozinha', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 66, nome: 'Boleira Bambu', valor: 110, imagem: './66.png', categoria: 'cozinha', linkpgm: '#', pago: false, pagoPor: ''},
   { id: 67, nome: 'Mesa de Centro Oval', valor: 228, imagem: './67.png', categoria: 'moveis', linkpgm: '#', pago: false, pagoPor: ''},
@@ -376,6 +376,7 @@ const presentes = [
   { id: 114, nome: 'PIX ', valor: 288, imagem: './106.png', categoria: 'outros', linkpgm: '#', pago: true, pagoPor: 'Tais Roberta Tachotte'},
   { id: 115, nome: 'PIX ', valor: 400, imagem: './106.png', categoria: 'outros', linkpgm: '#', pago: true, pagoPor: 'Franco'},
   { id: 116, nome: 'App casamento ', valor: 1500, imagem: './108.png', categoria: 'outros', linkpgm: '#', pago: true, pagoPor: 'Mateus Noronha'},
+  { id: 116, nome: 'PIX ', valor: 300, imagem: './106.png', categoria: 'outros', linkpgm: '#', pago: true, pagoPor: 'Gisele Basto'},
 ];
 
 // FILTROS - LISTA DE PRESENTES
